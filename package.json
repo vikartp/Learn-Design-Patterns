@@ -1,0 +1,30 @@
+{
+  "name": "learn-design-patterns",
+  "version": "1.0.0",
+  "description": "🏗️ The most comprehensive Design Patterns guide for JavaScript & TypeScript developers — from zero to mastery.",
+  "author": "",
+  "license": "MIT",
+  "keywords": [
+    "design-patterns",
+    "typescript",
+    "javascript",
+    "gof",
+    "software-architecture",
+    "learning",
+    "tutorial",
+    "creational-patterns",
+    "structural-patterns",
+    "behavioral-patterns"
+  ],
+  "scripts": {
+    "run:ts": "npx ts-node",
+    "run:js": "node",
+    "typecheck": "tsc --noEmit",
+    "example": "echo \"Usage: npm run run:ts -- <path-to-file.ts>\""
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0"
+  }
+}
